@@ -1,0 +1,82 @@
+{
+  "/": {
+    "type": "dir",
+    "children": {
+      "bin": {
+        "type": "dir",
+        "children": {},
+        "mtime": 1796026607.9114814
+      },
+      "boot": {
+        "type": "dir",
+        "children": {},
+        "mtime": 1796026607.9114997
+      },
+      "dev": {
+        "type": "dir",
+        "children": {},
+        "mtime": 1796026607.9115105
+      },
+      "etc": {
+        "type": "dir",
+        "children": {
+          "hostname": {
+            "type": "file",
+            "content": "aether\n",
+            "mtime": 1796026607.9115741
+          },
+          "os-release": {
+            "type": "file",
+            "content": "NAME=AETHER OS\nVERSION=1.0\n",
+            "mtime": 1796026607.911583
+          },
+          "motd": {
+            "type": "file",
+            "content": "Welcome to AETHER OS.\n",
+            "mtime": 1796026607.9115918
+          }
+        },
+        "mtime": 1796026607.911518
+      },
+      "home": {
+        "type": "dir",
+        "children": {
+          "user": {
+            "type": "dir",
+            "children": {},
+            "mtime": 1796026607.9115381
+          }
+        },
+        "mtime": 1796026607.9115257
+      },
+      "tmp": {
+        "type": "dir",
+        "children": {
+          "check.txt": {
+            "type": "file",
+            "content": "hello\n",
+            "mtime": 1796026607.9142199
+          },
+          "demo": {
+            "type": "dir",
+            "children": {},
+            "mtime": 1796026607.916819
+          }
+        },
+        "mtime": 1796026607.9115455
+      },
+      "var": {
+        "type": "dir",
+        "children": {
+          "log": {
+            "type": "dir",
+            "children": {},
+            "mtime": 1796026607.9115639
+          }
+        },
+        "mtime": 1796026607.911552
+      }
+    },
+    "mtime": 1796026607.9113176
+  }
+}
